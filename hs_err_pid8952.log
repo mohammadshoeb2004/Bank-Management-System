@@ -1,0 +1,265 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (mmap) failed to map 264241152 bytes. Error detail: G1 virtual space
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   This process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Zero Based Compressed Oops mode in which the Java heap is
+#     placed in the first 32GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 32GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (os_windows.cpp:3703), pid=8952, tid=19212
+#
+# JRE version:  (23.0.1+11) (build )
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (23.0.1+11-39, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, windows-amd64)
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -Dfile.encoding=UTF-8 --module-path=E:\Downloads\Bank Management System\build\classes bank.management.system.Transaction
+
+Host: 12th Gen Intel(R) Core(TM) i5-12450H, 12 cores, 15G,  Windows 11 , 64 bit Build 22621 (10.0.22621.4974)
+Time: Sat May 10 13:37:13 2025 US Eastern Standard Time elapsed time: 0.021918 seconds (0d 0h 0m 0s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x000001c2f6a31e20):  JavaThread "Unknown thread" [_thread_in_vm, id=19212, stack(0x0000006348200000,0x0000006348300000) (1024K)]
+
+Stack: [0x0000006348200000,0x0000006348300000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x6e08b9]  (no source info available)
+V  [jvm.dll+0x87dc83]  (no source info available)
+V  [jvm.dll+0x88010e]  (no source info available)
+V  [jvm.dll+0x8807e3]  (no source info available)
+V  [jvm.dll+0x27aee6]  (no source info available)
+V  [jvm.dll+0x6dd1c5]  (no source info available)
+V  [jvm.dll+0x6d104a]  (no source info available)
+V  [jvm.dll+0x35b3ea]  (no source info available)
+V  [jvm.dll+0x3637f6]  (no source info available)
+V  [jvm.dll+0x34fd5e]  (no source info available)
+V  [jvm.dll+0x34fff8]  (no source info available)
+V  [jvm.dll+0x3289cc]  (no source info available)
+V  [jvm.dll+0x32966e]  (no source info available)
+V  [jvm.dll+0x844355]  (no source info available)
+V  [jvm.dll+0x3b9848]  (no source info available)
+V  [jvm.dll+0x82d14c]  (no source info available)
+V  [jvm.dll+0x454d4e]  (no source info available)
+V  [jvm.dll+0x456bd1]  (no source info available)
+C  [jli.dll+0x52a3]  (no source info available)
+C  [ucrtbase.dll+0x29333]  (no source info available)
+C  [KERNEL32.DLL+0x1259d]  (no source info available)
+C  [ntdll.dll+0x5af38]  (no source info available)
+
+Lock stack of current Java thread (top to bottom):
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x00007ff9a5ff3618, length=0, elements={
+}
+
+Java Threads: ( => current thread )
+Total: 0
+
+Other Threads:
+  0x000001c2f8d18540 WorkerThread "GC Thread#0"                     [id=19360, stack(0x0000006348300000,0x0000006348400000) (1024K)]
+  0x000001c2f8d2d930 ConcurrentGCThread "G1 Main Marker"            [id=22976, stack(0x0000006348400000,0x0000006348500000) (1024K)]
+  0x000001c2f8d2e440 WorkerThread "G1 Conc#0"                       [id=5204, stack(0x0000006348500000,0x0000006348600000) (1024K)]
+
+[error occurred during error reporting (printing all threads), id 0xc0000005, EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ff9a573bfba]
+VM state: not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x00007ff9a6073a10] Heap_lock - owner thread: 0x000001c2f6a31e20
+
+Heap address: 0x0000000705200000, size: 4014 MB, Compressed Oops mode: Zero based, Oop shift amount: 3
+
+CDS archive(s) mapped at: [0x0000000000000000-0x0000000000000000-0x0000000000000000), size 0, SharedBaseAddress: 0x0000000800000000, ArchiveRelocationMode: 1.
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 0, Narrow klass range: 0x0
+
+GC Precious Log:
+ CardTable entry size: 512
+ Card Set container configuration: InlinePtr #cards 4 size 8 Array Of Cards #cards 16 size 48 Howl #buckets 8 coarsen threshold 3686 Howl Bitmap #cards 512 size 80 coarsen threshold 460 Card regions per heap region 1 cards per card region 4096
+
+Heap:
+ garbage-first heap   total reserved 4110336K, committed 0K, used 0K [0x0000000705200000, 0x0000000800000000)
+  region size 2048K, 0 young (0K), 0 survivors (0K)
+
+[error occurred during error reporting (printing heap information), id 0xc0000005, EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ff9a5b3c3c9]
+GC Heap History (0 events):
+No events
+
+Dll operation events (1 events):
+Event: 0.012 Loaded shared library C:\Program Files\Java\jdk-23\bin\java.dll
+
+Deoptimization events (0 events):
+No events
+
+Classes loaded (0 events):
+No events
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+VM Operations (0 events):
+No events
+
+Memory protections (0 events):
+No events
+
+Nmethod flushes (0 events):
+No events
+
+Events (0 events):
+No events
+
+
+Dynamic libraries:
+0x00007ff6bbe90000 - 0x00007ff6bbea0000 	C:\Program Files\Java\jdk-23\bin\java.exe
+0x00007ffa222d0000 - 0x00007ffa224e7000 	C:\windows\SYSTEM32\ntdll.dll
+0x00007ffa0e9c0000 - 0x00007ffa0e9db000 	C:\Program Files\Avast Software\Avast\aswhook.dll
+0x00007ffa1ffb0000 - 0x00007ffa20074000 	C:\windows\System32\KERNEL32.DLL
+0x00007ffa1f550000 - 0x00007ffa1f921000 	C:\windows\System32\KERNELBASE.dll
+0x00007ffa1fd30000 - 0x00007ffa1fe41000 	C:\windows\System32\ucrtbase.dll
+0x00007ff9a38b0000 - 0x00007ff9a38c7000 	C:\Program Files\Java\jdk-23\bin\jli.dll
+0x00007ff9df480000 - 0x00007ff9df49b000 	C:\Program Files\Java\jdk-23\bin\VCRUNTIME140.dll
+0x00007ffa20760000 - 0x00007ffa20911000 	C:\windows\System32\USER32.dll
+0x00007ffa13140000 - 0x00007ffa133d2000 	C:\windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.22621.4830_none_270fe7d773858e80\COMCTL32.dll
+0x00007ffa1f930000 - 0x00007ffa1f956000 	C:\windows\System32\win32u.dll
+0x00007ffa20f60000 - 0x00007ffa20f89000 	C:\windows\System32\GDI32.dll
+0x00007ffa21e10000 - 0x00007ffa21eb7000 	C:\windows\System32\msvcrt.dll
+0x00007ffa1fe50000 - 0x00007ffa1ff6b000 	C:\windows\System32\gdi32full.dll
+0x00007ffa1fc10000 - 0x00007ffa1fcaa000 	C:\windows\System32\msvcp_win.dll
+0x00007ffa20dc0000 - 0x00007ffa20df1000 	C:\windows\System32\IMM32.DLL
+0x00007ff9f4de0000 - 0x00007ff9f4dec000 	C:\Program Files\Java\jdk-23\bin\vcruntime140_1.dll
+0x00007ff9d1870000 - 0x00007ff9d18fe000 	C:\Program Files\Java\jdk-23\bin\msvcp140.dll
+0x00007ff9a5400000 - 0x00007ff9a614f000 	C:\Program Files\Java\jdk-23\bin\server\jvm.dll
+0x00007ffa219c0000 - 0x00007ffa21a71000 	C:\windows\System32\ADVAPI32.dll
+0x00007ffa21a80000 - 0x00007ffa21b27000 	C:\windows\System32\sechost.dll
+0x00007ffa1ff70000 - 0x00007ffa1ff98000 	C:\windows\System32\bcrypt.dll
+0x00007ffa21b30000 - 0x00007ffa21c44000 	C:\windows\System32\RPCRT4.dll
+0x00007ffa22210000 - 0x00007ffa22281000 	C:\windows\System32\WS2_32.dll
+0x00007ffa1e2d0000 - 0x00007ffa1e31d000 	C:\windows\SYSTEM32\POWRPROF.dll
+0x00007ffa14c90000 - 0x00007ffa14cc4000 	C:\windows\SYSTEM32\WINMM.dll
+0x00007ffa139d0000 - 0x00007ffa139da000 	C:\windows\SYSTEM32\VERSION.dll
+0x00007ffa1e2a0000 - 0x00007ffa1e2b3000 	C:\windows\SYSTEM32\UMPDC.dll
+0x00007ffa1e550000 - 0x00007ffa1e568000 	C:\windows\SYSTEM32\kernel.appcore.dll
+0x00007ff9f2250000 - 0x00007ff9f225a000 	C:\Program Files\Java\jdk-23\bin\jimage.dll
+0x00007ffa1ce50000 - 0x00007ffa1d082000 	C:\windows\SYSTEM32\DBGHELP.DLL
+0x00007ffa20110000 - 0x00007ffa204a0000 	C:\windows\System32\combase.dll
+0x00007ffa220a0000 - 0x00007ffa22177000 	C:\windows\System32\OLEAUT32.dll
+0x00007ffa0ea10000 - 0x00007ffa0ea42000 	C:\windows\SYSTEM32\dbgcore.DLL
+0x00007ffa1fcb0000 - 0x00007ffa1fd2b000 	C:\windows\System32\bcryptPrimitives.dll
+0x00007ff9dca40000 - 0x00007ff9dca5e000 	C:\Program Files\Java\jdk-23\bin\java.dll
+0x00007ffa20550000 - 0x00007ffa206f1000 	C:\windows\System32\ole32.dll
+0x00007ffa21100000 - 0x00007ffa21988000 	C:\windows\System32\SHELL32.dll
+0x00007ffa1f410000 - 0x00007ffa1f54f000 	C:\windows\System32\wintypes.dll
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Program Files\Java\jdk-23\bin;C:\windows\SYSTEM32;C:\Program Files\Avast Software\Avast;C:\windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.22621.4830_none_270fe7d773858e80;C:\Program Files\Java\jdk-23\bin\server
+
+VM Arguments:
+jvm_args: -Dfile.encoding=UTF-8 --module-path=E:\Downloads\Bank Management System\build\classes 
+java_command: bank.management.system.Transaction
+java_class_path (initial): E:\Downloads\jcalendar-tz-1.3.3-4.jar;E:\Downloads\mysql-connector-java-8.0.28.jar;E:\Downloads\Bank Management System\build\classes
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 4                                         {product} {ergonomic}
+     uint ConcGCThreads                            = 3                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 10                                        {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 2097152                                   {product} {ergonomic}
+   size_t InitialHeapSize                          = 264241152                                 {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MarkStackSizeMax                         = 536870912                                 {product} {ergonomic}
+   size_t MaxHeapSize                              = 4208984064                                {product} {ergonomic}
+   size_t MinHeapDeltaBytes                        = 2097152                                   {product} {ergonomic}
+   size_t MinHeapSize                              = 8388608                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 5832704                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122945536                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122880000                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 4208984064                             {manageable} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags foldmultilines=false
+ #1: stderr all=off uptime,level,tags foldmultilines=false
+
+Environment Variables:
+JAVA_HOME=C:\Program Files\Java\jdk-23
+PATH=C:\Program Files\Common Files\Oracle\Java\javapath;D:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files (x86)\VMware\VMware Player\bin\;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;D:\Program Files\Java\jdk-23;C:\Program Files\Java\jdk-23;E:\Program Files\PuTTY\;C:\Program Files\MySQL\MySQL Shell 8.0\bin;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\mohd soheb\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\mohd soheb\AppData\Local\Programs\Python\Python312\;C:\Users\mohd soheb\AppData\Local\Programs\Python\Launcher\;C:\Users\mohd soheb\AppData\Local\Microsoft\WindowsApps;C:\Users\mohd soheb\AppData\Local\Programs\Microsoft VS Code\bin;E:\Program Files\Java\jdk-17\bin;
+USERNAME=mohd soheb
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 154 Stepping 3, GenuineIntel
+TMP=C:\Users\MOHDSO~1\AppData\Local\Temp
+TEMP=C:\Users\MOHDSO~1\AppData\Local\Temp
+
+
+
+
+Periodic native trim disabled
+
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 11 , 64 bit Build 22621 (10.0.22621.4974)
+OS uptime: 0 days 7:02 hours
+Hyper-V role detected
+
+CPU: total 12 (initial active 12) (6 cores per cpu, 2 threads per core) family 6 model 154 stepping 3 microcode 0x432, cx8, cmov, fxsr, ht, mmx, 3dnowpref, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, lzcnt, tsc, tscinvbit, avx, avx2, aes, erms, clmul, bmi1, bmi2, adx, sha, fma, vzeroupper, clflush, clflushopt, clwb, hv, serialize, rdtscp, rdpid, fsrm, gfni, f16c, cet_ibt, cet_ss
+Processor Information for processor 0
+  Max Mhz: 2000, Current Mhz: 2000, Mhz Limit: 2000
+Processor Information for processor 1
+  Max Mhz: 2000, Current Mhz: 2000, Mhz Limit: 2000
+Processor Information for processor 2
+  Max Mhz: 2000, Current Mhz: 1520, Mhz Limit: 2000
+Processor Information for processor 3
+  Max Mhz: 2000, Current Mhz: 2000, Mhz Limit: 2000
+Processor Information for processor 4
+  Max Mhz: 2000, Current Mhz: 2000, Mhz Limit: 2000
+Processor Information for processor 5
+  Max Mhz: 2000, Current Mhz: 2000, Mhz Limit: 2000
+Processor Information for processor 6
+  Max Mhz: 2000, Current Mhz: 1520, Mhz Limit: 2000
+Processor Information for processor 7
+  Max Mhz: 2000, Current Mhz: 2000, Mhz Limit: 2000
+Processor Information for processor 8
+  Max Mhz: 2000, Current Mhz: 1500, Mhz Limit: 1500
+Processor Information for processor 9
+  Max Mhz: 2000, Current Mhz: 1500, Mhz Limit: 1500
+Processor Information for processor 10
+  Max Mhz: 2000, Current Mhz: 1500, Mhz Limit: 1500
+Processor Information for processor 11
+  Max Mhz: 2000, Current Mhz: 1500, Mhz Limit: 1500
+
+Memory: 4k page, system-wide physical 16052M (5273M free)
+TotalPageFile size 24147M (AvailPageFile size 10M)
+current process WorkingSet (physical memory assigned to process): 12M, peak: 12M
+current process commit charge ("private bytes"): 65M, peak: 317M
+
+vm_info: Java HotSpot(TM) 64-Bit Server VM (23.0.1+11-39) for windows-amd64 JRE (23.0.1+11-39), built on 2024-09-30T07:20:43Z with MS VC++ 17.6 (VS2022)
+
+END.
